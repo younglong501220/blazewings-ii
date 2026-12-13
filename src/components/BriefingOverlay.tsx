@@ -34,11 +34,11 @@ export const BriefingOverlay: React.FC<BriefingOverlayProps> = ({
         <div className="text-center mb-6">
           <div className="text-xs uppercase font-bold text-[#d4a754] tracking-[0.35em] mb-1.5 flex items-center justify-center gap-2">
             <span className="w-8 h-px bg-[#d4a754]/40" />
-            AIRATTACK 2 TRIBUTE · PACIFIC 1944
+            BLAZEWINGS II · PACIFIC 1944
             <span className="w-8 h-px bg-[#d4a754]/40" />
           </div>
           <h1 className="text-4xl md:text-5xl font-black text-amber-400 tracking-wider uppercase drop-shadow-[0_4px_12px_rgba(251,191,36,0.4)]">
-            極限空戰 1944
+            烈焰雙翼 II
           </h1>
           <p className="text-stone-300 text-sm md:text-base tracking-[0.2em] font-medium mt-1">
             縱軸 3D 二戰電影級突襲 · 雙層戰場實裝版

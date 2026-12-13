@@ -1,5 +1,5 @@
 /**
- * Web Audio API Sound Synthesizer for 極限空戰 1944
+ * Web Audio API Sound Synthesizer for 烈焰雙翼 II
  * Purely algorithmic sound generation - zero external assets required.
  */
 
